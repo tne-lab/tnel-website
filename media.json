@@ -24,12 +24,28 @@
     "image": "https://i.ytimg.com/vi/IctxfyMVOKc/hqdefault.jpg"
   },
   {
-    "url": "https://www.youtube.com/watch?v=V1UcPYHkyMI",
+    "url": "https://med.umn.edu/news/university-minnesota-awarded-6-million-develop-new-treatments-suicidality-and-severe-mental-illness",
     "pinned": true,
-    "source": "YouTube",
-    "title": "YouTube video",
+    "source": "Medical School",
+    "title": "University of Minnesota awarded up to $6 million to develop new treatments for suicidality and severe mental illness",
+    "description": "A University of Minnesota Medical School research team has been awarded up to $6 million from the Advanced Research Projects Agency for Health (ARPA-H), an agency within the U.S. Department of Health and Human Services, to develop more effective treatments for people with severe mental health issues, including thoughts of suicide.",
+    "image": "https://med.umn.edu/sites/med.umn.edu/files/images/medweb_banner_maroon_15.png"
+  },
+  {
+    "url": "https://mndrivebrainconditions.umn.edu/mndrive-brain-conditions-celebrates-collaboration-and-innovation-2026-research-retreat?utm_source",
+    "pinned": true,
+    "source": "mndrivebrainconditions.umn.edu",
+    "title": "MnDRIVE Brain Conditions Celebrates Collaboration and Innovation at 2026 Research Retreat | MnDRIVE Brain Conditions",
     "description": "",
-    "image": "https://img.youtube.com/vi/V1UcPYHkyMI/hqdefault.jpg"
+    "image": "https://mndrivebrainconditions.umn.edu/sites/mndrivebrainconditions.umn.edu/files/2022-12/twitter_logo.png"
+  },
+  {
+    "url": "https://brief.umn.edu/feature/alik-widge-reveals-how-brain-stimulation-improves-cognition-decision-making-mental-health?utm_source",
+    "pinned": true,
+    "source": "Brief",
+    "title": "Alik Widge reveals how brain stimulation improves cognition, decision-making in mental health disorders",
+    "description": "For the full story, read New study reveals how brain stimulation improves cognition, decision-making in mental health disorders.",
+    "image": "https://brief.umn.edu/sites/brief.umn.edu/files/2025-01/Alik%20Widge.png"
   },
   {
     "url": "https://www.minnpost.com/mental-health-addiction/2023/07/university-of-minnesota-researchers-hope-freud-tool-will-detect-early-signs-of-serious-mental-illness/",
@@ -102,5 +118,13 @@
     "title": "Brain Stimulation to Treat Severe Mental Illness",
     "description": "Video by University of Minnesota Medical School",
     "image": "https://i.ytimg.com/vi/RrxoW5IgGes/hqdefault.jpg"
+  },
+  {
+    "url": "https://mndrivebrainconditions.umn.edu/celebrating-excellence-research-deans-distinguished-research-lectureship?utm_source",
+    "pinned": false,
+    "source": "mndrivebrainconditions.umn.edu",
+    "title": "Celebrating Excellence in Research: Dean's Distinguished Research Lectureship | MnDRIVE Brain Conditions",
+    "description": "",
+    "image": "https://mndrivebrainconditions.umn.edu/sites/mndrivebrainconditions.umn.edu/files/2022-12/twitter_logo.png"
   }
 ]
